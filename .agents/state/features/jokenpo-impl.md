@@ -18,4 +18,4 @@
   - `bot-tester/bot.mjs` testado com 3 bots simultâneos (`BotAlucard`, `BotBelmont`, `BotNosferatu`).
 
 ## Próxima tarefa imediata
-- **Deploy no Render (preparado):** `@fastify/static` configurado em `server/src/server.ts` para servir `client/dist` com fallback SPA, `package.json` na raiz (`npm run build` / `npm start`), `render.yaml` e `.gitignore` criados. Falta apenas subir o repositório para o GitHub, gerar `ADMIN_PASSWORD_HASH` via `npm --prefix server run hash-password -- "<senha>"` e criar o Web Service no Render.
+- **Deploy no Koyeb (preparado):** `@fastify/static` configurado em `server/src/server.ts` para servir `client/dist` com fallback SPA, `package.json` na raiz (`engines.node >=20`, `npm run build`, `npm start`) e `.gitignore` configurados. Repositório publicado em `https://github.com/AscensionismSS/jokenpo-vampiro` (branch `main`).

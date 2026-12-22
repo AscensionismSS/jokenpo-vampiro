@@ -2,6 +2,9 @@
   "name": "jokenpo-vampiro",
   "version": "1.0.0",
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "npm --prefix client install --include=dev && npm --prefix client run build && npm --prefix server install --include=dev && npm --prefix server run build",
     "start": "npm --prefix server start"
