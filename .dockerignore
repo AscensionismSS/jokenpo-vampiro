@@ -1,0 +1,9 @@
+node_modules
+client/node_modules
+server/node_modules
+bot-tester
+.git
+.agents
+.env
+client/dist
+server/dist
