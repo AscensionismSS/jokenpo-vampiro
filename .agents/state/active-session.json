@@ -1,0 +1,13 @@
+{
+  "activeFeature": "jokenpo-impl",
+  "lockedAt": "2026-12-22T14:12:00",
+  "allowedPaths": [
+    "server/src/",
+    "client/src/",
+    "bot-tester/"
+  ],
+  "sharedPaths": [
+    ".agents/state/features/jokenpo-impl.md"
+  ],
+  "notes": "Alinhamento dos ticks do slider (18px thumb) e remoção da opção/lógica rematchOnTie no Frontend e Backend."
+}
